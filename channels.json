@@ -1,0 +1,23 @@
+{
+ "channels": [
+  {
+   "id": "yt-main",
+   "type": "youtube",
+   "name": "road_mentor",
+   "perDay": 1,
+   "times": [
+    "18:30"
+   ]
+  },
+  {
+   "id": "ig-main",
+   "type": "instagram",
+   "name": "road.mentors",
+   "perDay": 1,
+   "times": [
+    "18:30"
+   ],
+   "tokenName": "IG_TOKEN_main"
+  }
+ ]
+}
